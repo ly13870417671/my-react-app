@@ -1,0 +1,66 @@
+.history-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid #ececec;
+  background: #fff;
+}
+
+.history-item:last-child {
+  border-bottom: none;
+}
+
+.item-content {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.interview-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: #000;
+  min-width: 150px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.interview-details {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.time-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.time-label {
+  color: #8c8c8c;
+  font-weight: 500;
+}
+
+.time-value {
+  color: #000;
+  font-weight: 400;
+}
+
+.location-info {
+  font-size: 13px;
+  color: #666;
+}
+
+.item-actions {
+  flex-shrink: 0;
+}
+
+.history-more-btn {
+  color: "#2b4096";
+  font-size: 18px;
+  width: 50px;
+}

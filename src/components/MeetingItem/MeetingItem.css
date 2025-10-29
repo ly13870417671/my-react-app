@@ -1,0 +1,5 @@
+.meeting-dashboard {
+  padding: 32px;
+  padding-top: 0;
+  min-height: calc(100vh - 120px);
+}

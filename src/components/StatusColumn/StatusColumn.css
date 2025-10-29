@@ -1,0 +1,28 @@
+.status-column {
+  border-radius: 12px;
+}
+
+.column-header {
+  padding: 20px 0px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.column-title {
+  font-size: 16px;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.meeting-count {
+  font-size: 14px;
+  color: #666;
+  font-weight: 500;
+}
+
+.meeting-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
